@@ -1,8 +1,8 @@
 ---
 theme: default
 colorSchema: light
-image: KotlinConfStart.png
-layout: image
+background: cover.jpeg
+#layout: image
 class: text-center
 highlighter: shiki
 shiki:
@@ -13,9 +13,14 @@ drawings:
   persist: false
 transition: slide-up
 css: unocss
-title: 'Kotlin Clean Architecture for Serverless: Business Logic You Can Take Anywhere'
+title: 'Clean Architecture for Serverless: Business Logic You Can Take Anywhere'
 ---
 
+# Clean Architecture for Serverless: Business Logic You Can Take Anywhere
+
+<div class="pt-12">
+    Elena van Engelen - Maslova
+</div>
 
 <!--
 Wow! what a great crowd! Thank you for being here!
@@ -96,7 +101,6 @@ class: px-8
   <ul class="text-left text-lg leading-relaxed text-slate-700 space-y-4 flex-1">
     <li><strong>Senior Software Engineer</strong> specializing in Kotlin and cloud-native solutions.</li>
     <li>Currently working as <strong>Lead Engineer</strong> at <strong>AZL (Life & Pensions – NN Group)</strong>.</li>
-    <li>4× AWS and 3× Azure certified</li>
    <li>AWS Community Builder in Serverless Category</li>
     <li><strong>Author</strong> of <em>Kotlin Crash Course</em> book and a <strong>blogger</strong> on Kotlin & Cloud topics.</li>
   </ul>
@@ -944,7 +948,3 @@ At the end of my Kotlin Crash Course book, chapter 13 walks you through building
 And if you’d like to stay in touch or ask follow-up questions after today, feel free to connect with me through my website or socials.
 -->
 
----
-image: KotlinConfEnd.png
-layout: image
----
