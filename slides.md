@@ -81,28 +81,86 @@ Clean Architecture to isolate business logic from cloud specific code
 -->
 
 ---
-class: px-8
+class: p-0
 ---
 
-# Hi, I'm Elena van Engelen 👋
+<!-- Day / Night split scene -->
+<div class="absolute inset-0 flex">
 
-<v-clicks>
+  <!-- ☀️ AZURE BY DAY -->
+  <div class="w-1/2 h-full bg-gradient-to-b from-sky-300 via-sky-200 to-amber-100 text-slate-800 flex flex-col justify-center px-8 space-y-5 relative overflow-hidden">
+    <div class="text-6xl">☀️</div>
+    <div class="text-3xl font-extrabold tracking-tight">Azure <span class="text-amber-600">by day</span></div>
+    <v-clicks>
+      <div>
+        <div class="text-xl"><strong>Lead Engineer</strong> at <strong>AZL</strong></div>
+        <div class="text-base text-slate-600">Life &amp; Pensions – NN Group ☁️</div>
+      </div>
+    </v-clicks>
+    <img src="/KotlinLogo.svg" alt="Kotlin" class="absolute bottom-6 right-6 w-16 opacity-90 drop-shadow" />
+  </div>
 
-<ul class="text-left text-lg leading-relaxed text-slate-700 space-y-4 pt-6 w-full">
-  <li><strong>Senior Software Engineer</strong> specializing in Kotlin and cloud-native solutions.</li>
-  <li><strong>Lead Engineer</strong> at <strong>AZL (Life & Pensions – NN Group)</strong> — Azure at the day job.</li>
-  <li><strong>AWS</strong> as a hobby ☁️ (distinct from Azure at work).</li>
-  <li>Recently won the <strong>Creative Track Awards</strong> in the <strong>AWS 10,000 AIdeas Competition</strong> 🏆 (last month).</li>
-  <li><strong>AWS Community Builder</strong> in the Serverless category.</li>
-</ul>
+  <!-- 🌙 AWS BY NIGHT -->
+  <div class="w-1/2 h-full bg-gradient-to-b from-indigo-950 via-slate-900 to-slate-800 text-slate-100 flex flex-col justify-center px-8 space-y-5 relative overflow-hidden">
+    <div class="absolute top-6 right-10 text-yellow-200 text-lg">✨</div>
+    <div class="absolute top-20 right-24 text-yellow-100 text-sm">✨</div>
+    <div class="absolute top-12 left-10 text-yellow-100 text-xs">✦</div>
+    <div class="text-6xl">🌙</div>
+    <div class="text-3xl font-extrabold tracking-tight">AWS <span class="text-orange-400">by night</span></div>
+    <v-clicks>
+      <div class="text-xl"><strong>AWS Community Builder</strong> — Serverless</div>
+      <div>
+        <div class="text-xl">🏆 Winner, <strong>AWS 10,000 AIdeas</strong></div>
+        <div class="text-base text-slate-300">...with an open-source project 🌱</div>
+      </div>
+    </v-clicks>
+    <img src="/KotlinLogo.svg" alt="Kotlin" class="absolute bottom-6 right-6 w-16 opacity-90 drop-shadow" />
+  </div>
 
-</v-clicks>
+</div>
+
+<!-- Greeting heading (overlays the split, readable on both sides) -->
+<div class="absolute top-4 left-0 right-0 flex justify-center z-20">
+  <span class="bg-white/85 text-slate-900 text-2xl font-bold px-5 py-2 rounded-full shadow-lg backdrop-blur">
+    Hi, I'm Elena van Engelen 👋
+  </span>
+</div>
+
+<!-- 🔴 Red rubber stamp slams across the whole slide -->
+<v-click>
+<div class="absolute inset-0 flex items-center justify-center z-30 pointer-events-none">
+  <div class="jspring-stamp">Married with Children</div>
+</div>
+</v-click>
+
+<style>
+.jspring-stamp {
+  color: #ff1a1a;
+  border: 7px solid #ff1a1a;
+  border-radius: 0.6rem;
+  padding: 0.6rem 1.8rem;
+  font-size: 2.6rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 1;
+  background: transparent;
+  box-shadow: 0 0 0 3px #ff1a1a inset;
+  animation: jspring-stamp-slam 0.45s cubic-bezier(0.2, 0.9, 0.25, 1.25) both;
+}
+@keyframes jspring-stamp-slam {
+  0%   { transform: rotate(-14deg) scale(3.2); opacity: 0; }
+  55%  { transform: rotate(-14deg) scale(0.88); opacity: 1; }
+  100% { transform: rotate(-14deg) scale(1); opacity: 1; }
+}
+</style>
 
 <!--
 - 3 mins
-- Quick intro: I'm a Senior Software Engineer focused on Kotlin and cloud-native solutions, and Lead Engineer at AZL (Life & Pensions – NN Group), where Azure is the day job.
-- AWS is my hobby outside of work — and it paid off recently: last month I won the Creative Track Awards in the AWS 10,000 AIdeas Competition.
-- I'm also an AWS Community Builder in the Serverless category. Anyway, let's get started...
+- Quick intro, with a twist: I live a double life.
+- ☀️ Azure by day: I'm Lead Engineer at AZL (Life & Pensions – NN Group), where Azure is the day job.
+- 🌙 AWS by night: that's my passion. I'm an AWS Community Builder in the Serverless category, and last month I won the AWS 10,000 AIdeas Competition with an open-source project.
+- (stamp lands) And the real production environment? Married with Children. Let's get started...
 -->
 
 ---
