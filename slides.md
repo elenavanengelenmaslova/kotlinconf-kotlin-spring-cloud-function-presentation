@@ -1,9 +1,9 @@
 ---
 theme: default
 colorSchema: light
-background: cover.jpeg
-#layout: image
-class: text-center
+layout: image
+image: /JSpringTitle.png
+backgroundSize: contain
 highlighter: shiki
 shiki:
   theme: nord
@@ -13,14 +13,8 @@ drawings:
   persist: false
 transition: slide-up
 css: unocss
-title: 'Clean Architecture for Serverless: Business Logic You Can Take Anywhere'
+title: 'J-Spring 2026 — Clean Architecture for Serverless: Business Logic You Can Take Anywhere'
 ---
-
-# Clean Architecture for Serverless: Business Logic You Can Take Anywhere
-
-<div class="pt-12">
-    Elena van Engelen - Maslova
-</div>
 
 <!--
 Wow! what a great crowd! Thank you for being here!
@@ -94,30 +88,21 @@ class: px-8
 
 <v-clicks>
 
-
-<div class="flex flex-col md:flex-row gap-6 items-start pt-6 max-w-6xl">
-
-  <!-- Left: Bullet points including author/blogger -->
-  <ul class="text-left text-lg leading-relaxed text-slate-700 space-y-4 flex-1">
-    <li><strong>Senior Software Engineer</strong> specializing in Kotlin and cloud-native solutions.</li>
-    <li>Currently working as <strong>Lead Engineer</strong> at <strong>AZL (Life & Pensions – NN Group)</strong>.</li>
-   <li>AWS Community Builder in Serverless Category</li>
-    <li><strong>Author</strong> of <em>Kotlin Crash Course</em> book and a <strong>blogger</strong> on Kotlin & Cloud topics.</li>
-  </ul>
-
-  <!-- Right: Book photo only -->
-  <div class="flex-shrink-0">
-    <img src="/MeAndBook.jpg" alt="Kotlin Crash Course"
-      class="rounded-xl shadow-lg w-[200px] h-auto object-cover" />
-  </div>
-
-</div>
+<ul class="text-left text-lg leading-relaxed text-slate-700 space-y-4 pt-6 w-full">
+  <li><strong>Senior Software Engineer</strong> specializing in Kotlin and cloud-native solutions.</li>
+  <li><strong>Lead Engineer</strong> at <strong>AZL (Life & Pensions – NN Group)</strong> — Azure at the day job.</li>
+  <li><strong>AWS</strong> as a hobby ☁️ (distinct from Azure at work).</li>
+  <li>Recently won the <strong>Creative Track Awards</strong> in the <strong>AWS 10,000 AIdeas Competition</strong> 🏆 (last month).</li>
+  <li><strong>AWS Community Builder</strong> in the Serverless category.</li>
+</ul>
 
 </v-clicks>
 
 <!--
-- 3- mins
-- This is me looking very happy the book is finally finished -  if anyone asks you to write a book - don't do it. It's like giving birth to another child - I already have 2 real children - it only takes longer than 9 months to do it. Really don't do it! Anyway, let's get started...
+- 3 mins
+- Quick intro: I'm a Senior Software Engineer focused on Kotlin and cloud-native solutions, and Lead Engineer at AZL (Life & Pensions – NN Group), where Azure is the day job.
+- AWS is my hobby outside of work — and it paid off recently: last month I won the Creative Track Awards in the AWS 10,000 AIdeas Competition.
+- I'm also an AWS Community Builder in the Serverless category. Anyway, let's get started...
 -->
 
 ---
@@ -307,7 +292,7 @@ fun uploadDocument(): Function<APIGatewayProxyRequestEvent, APIGatewayProxyRespo
     return Function { event ->
         APIGatewayProxyResponseEvent()
             .withStatusCode(200)
-            .withBody("Hello KotlinConf 2025!")
+            .withBody("Hello J-Spring 2026!")
     }
 }
 ```
@@ -453,9 +438,7 @@ Then we’ll live-code how to use Clean Architecture with Spring Cloud Function 
 
 ## Solution Design
 
-<br>
-
-<img src="/SolutionDesign.png" alt="Solution Design" class="max-w-[60%] max-h-[40vh] object-contain mx-auto" />
+<img src="/SolutionDesign.png" alt="Solution Design" class="max-w-[60%] max-h-[40vh] object-contain mx-auto mt-2" />
 
 <!-- 
 
@@ -948,3 +931,13 @@ At the end of my Kotlin Crash Course book, chapter 13 walks you through building
 And if you’d like to stay in touch or ask follow-up questions after today, feel free to connect with me through my website or socials.
 -->
 
+
+---
+layout: image
+image: /JSpringClosing.png
+backgroundSize: contain
+---
+
+<!--
+Thank you! Closing / J-Spring branding.
+-->
