@@ -307,7 +307,7 @@ fun uploadDocument(): Function<APIGatewayProxyRequestEvent, APIGatewayProxyRespo
     return Function { event ->
         APIGatewayProxyResponseEvent()
             .withStatusCode(200)
-            .withBody("Hello KotlinConf 2025!")
+            .withBody("Hello, world!")
     }
 }
 ```
@@ -468,12 +468,12 @@ So we are not using a Hello world, however, the use case is still simple, we hav
 
 ---
 class: center
+preload: true
 ---
 
 # Clean Architecture for Serverless
 
-<img src="/CleanArch.png" alt="Clean Architecture" class="w-4/5 h-auto" />
-
+<img src="/CleanArch.png" alt="Clean Architecture" class="max-w-[85%] max-h-[65vh] object-contain mx-auto" />
 
 <!--
 - 4 mins
